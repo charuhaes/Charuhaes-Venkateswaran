@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Charuhaes Venkateswaran | Animated Portfolio</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f7f7f7; overflow-x: hidden; }
+    header {
+      background: linear-gradient(135deg, #15314a, #1b4d72);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+      animation: fadeDown 1.2s ease-out;
+    }
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    section {
+      max-width: 900px;
+      margin: 40px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+      opacity: 0;
+      transform: translateY(40px);
+      animation: riseUp 1s ease forwards;
+    }
+    section:nth-of-type(2) { animation-delay: 0.2s; }
+    section:nth-of-type(3) { animation-delay: 0.4s; }
+    section:nth-of-type(4) { animation-delay: 0.6s; }
+    section:nth-of-type(5) { animation-delay: 0.8s; }
+    section:nth-of-type(6) { animation-delay: 1s; }
+    section:nth-of-type(7) { animation-delay: 1.2s; }
+    @keyframes riseUp {
+      to { opacity: 1; transform: translateY(0); }
+    }
+    h2 {
+      color: #1b3a57;
+      border-left: 4px solid #1b3a57;
+      padding-left: 10px;
+      animation: slideInLeft 0.8s ease;
+    }
+    @keyframes slideInLeft {
+      from { opacity: 0; transform: translateX(-40px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+    }
+    section:hover {
+      transform: scale(1.01);
+      transition: 0.3s ease;
+    }
+    footer {
+      text-align: center;
+      padding: 25px;
+      margin-top: 60px;
+      background: #1b3a57;
+      color: white;
+      animation: fadeDown 1.2s ease-out;
+    }
+    .contact { text-align: center; font-size: 18px; }
+  </style>
+</head>
+<body>
+<header>
+  <h1>Charuhaes Venkateswaran</h1>
+  <p>Graduate Civil Engineer | Transport & Construction Enthusiast</p>
+</header>
+<section>
+  <h2>About Me</h2>
+  <p>
+    Master of Civil Engineering student with hands-on experience in transport modelling (AIMSUN), CAD drafting,
+    and construction-site supervision. Skilled in Python, traffic analysis, and engineering documentation.
+    Motivated to contribute to transport, construction, and infrastructure development roles.
+  </p>
+</section>
+<section>
+  <h2>Skills</h2>
+  <div class="skills-grid">
+    <div>
+      <h3>Technical & Engineering</h3>
+      <ul>
+        <li>Project Management</li>
+        <li>Resource Coordination</li>
+        <li>Quality Control</li>
+        <li>Health & Safety Compliance</li>
+        <li>Traffic Modelling (AIMSUN)</li>
+        <li>Transport Analysis</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Software</h3>
+      <ul>
+        <li>AutoCAD</li>
+        <li>Revit</li>
+        <li>MS Project</li>
+        <li>AIMSUN</li>
+        <li>DeepSoil</li>
+        <li>Microsoft Office</li>
+        <li>Python</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Soft Skills</h3>
+      <ul>
+        <li>Customer-focused mindset</li>
+        <li>Team collaboration</li>
+        <li>Quick learner</li>
+        <li>Problem solving</li>
+        <li>Clear communication</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section>
+  <h2>Experience</h2>
+  <h3>Domino’s Pizza — Store Person & Delivery Driver</h3>
+  <p><em>Devonport, Auckland | Oct 2025 – Present</em></p>
+  <ul>
+    <li>Handled stock control and supported daily store operations.</li>
+    <li>Delivered orders efficiently with strong customer service.</li>
+    <li>Maintained time management and safety compliance.</li>
+  </ul>
+  <h3>Abirami Construction — Site Engineer</h3>
+  <p><em>India | Jun 2023 – Mar 2024</em></p>
+  <ul>
+    <li>Coordinated materials and labour onsite.</li>
+    <li>Performed QA inspections on construction activities.</li>
+    <li>Worked with subcontractors and managed documentation.</li>
+  </ul>
+  <h3>A.J.M & Co. — Civil Intern</h3>
+  <p><em>India | (Add dates)</em></p>
+  <ul>
+    <li>Assisted in site supervision and project planning.</li>
+    <li>Supported design documentation and technical checks.</li>
+  </ul>
+</section>
+<section>
+  <h2>Projects</h2>
+  <h3>Transport Modelling (AIMSUN)</h3>
+  <p>Developed a traffic simulation model, tested scenarios, and analysed congestion and signal timing.</p>
+  <h3>CAD Drafting & 3D Modelling</h3>
+  <p>Produced engineering drawings and 3D structural components for academic and practical projects.</p>
+  <h3>Construction Supervision</h3>
+  <p>Managed QA checks, labour coordination, and material tracking on active construction sites.</p>
+</section>
+<section>
+  <h2>Education</h2>
+  <p><strong>Master of Engineering Studies (Civil Engineering)</strong><br />University of Auckland — Expected 2025</p>
+  <p><strong>Bachelor of Engineering (Civil)</strong><br />Sri Sairam Engineering College — 2023</p>
+</section>
+<section>
+  <h2>Extracurricular</h2>
+  <ul>
+    <li>Volunteer — Manawa Mai Open Day, University of Auckland</li>
+    <li>Cricket & Badminton player — teamwork & discipline</li>
+  </ul>
+</section>
+<section class="contact">
+  <h2>Contact</h2>
+  <p>Email: <strong>charuhaes0310@gmail.com</strong></p>
+  <p>Phone: <strong>+64 225045870</strong></p>
+  <p>Location: Auckland, New Zealand</p>
+</section>
+<footer>
+  © 2025 Charuhaes Venkateswaran — Animated Portfolio Website
+</footer>
+</body>
+</html>
